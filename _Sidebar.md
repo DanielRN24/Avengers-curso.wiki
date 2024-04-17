@@ -5,6 +5,6 @@
 [About](About)
 
 
-# [Instalaciones](Instalaciones)
+### [Instalaciones](Instalaciones)
 
 ### Footer
